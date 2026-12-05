@@ -581,3 +581,8 @@ textarea {
 .FtjPK.r0etU {
   box-shadow: unset;
 }
+
+/* Disable all animations */
+* {
+  animation: unset !important;
+}
